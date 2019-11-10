@@ -4,7 +4,7 @@
 * Added coordinate system
 
 Current state:
-![Picture 1.](Screenshots/Week1_scene_camera.png)
+![](Code/Screenshots/Week1_scene_camera.png)
 
 # Next week plan:
 * Add objects
