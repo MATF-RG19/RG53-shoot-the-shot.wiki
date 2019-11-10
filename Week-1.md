@@ -4,7 +4,7 @@
 * Added coordinate system
 
 Picture 1.
-![](Week1_scene_camera.png)
+![](file:///home/milos/Desktop/RG53-shoot-the-shot/Screenshots/Week1_scene_camera.png)
 
 # Next week plan:
 * Add objects
