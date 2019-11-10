@@ -4,7 +4,7 @@
 * Added coordinate system
 
 Current state:
-![](Code/Screenshots/Week1_scene_camera.png)
+![](https://github.com/MATF-RG19/RG53-shoot-the-shot/blob/master/Screenshots/Week1_scene_camera.png)
 
 # Next week plan:
 * Add objects
